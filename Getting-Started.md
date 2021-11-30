@@ -1,0 +1,1 @@
+You're probably wondering how to start coding with BahamutGUI.
